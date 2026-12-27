@@ -211,7 +211,9 @@ def apply(qfile, ufile):
     for item in q.get("posts", []):
         if item["id"] in u and item.get("status") != "cancelled":
             item.update(u[item["id"]])
-    q["poster_ran"] = iso(now())
+    last = q.get("poster_ran")
+    if u or not last or now() - parse(last) > timedelta(hours=6):  # heartbeat without a commit every 5 minutes
+        q["poster_ran"] = iso(now())
     json.dump(q, open(qfile, "w"), indent=1, ensure_ascii=False)
 
 
