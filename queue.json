@@ -207,6 +207,27 @@
    "status": "queued",
    "queued_at": "2026-12-28T13:41:28Z",
    "ig_username": "thewandering.chronicler"
+  },
+  {
+   "id": "p_18ea3c4065-tiktok_histok",
+   "when": "2026-12-28T17:30:00Z",
+   "caption": "He was asked to pick the most beautiful goddess. Troy paid for it. 🍎🔥\n\nA burning-torch dream, a bear, a golden apple and three bribes... so which gift would you have picked: power, victory or love? 👇\n\n#greekmythology #history #historytok #histok #trojanwar #mythology #ancientgreece\n\nNarrated with an AI voice.",
+   "asset_url": "https://github.com/yazrayes-prog/reel-poster/releases/download/queue/p_18ea3c4065-tiktok_histok.mp4",
+   "asset_id": 958720758,
+   "status": "queued",
+   "queued_at": "2026-12-28T13:42:27Z",
+   "platform": "tiktok",
+   "tt_username": "histok31",
+   "mode": "inbox",
+   "tiktok": {
+    "privacy_level": null,
+    "allow_comment": false,
+    "allow_duet": false,
+    "allow_stitch": false,
+    "brand_organic": false,
+    "brand_content": false,
+    "is_aigc": true
+   }
   }
  ],
  "poster_ran": "2026-12-28T13:37:06Z"
