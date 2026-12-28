@@ -526,6 +526,27 @@
     "brand_content": false,
     "is_aigc": true
    }
+  },
+  {
+   "id": "p_ee849fc9ef-tiktok_histok",
+   "when": "2027-01-05T18:00:00Z",
+   "caption": "Rubber used to melt every summer. Your tyres exist because of a hot stove and a dad with a bumpy tricycle. 🛞\n\nFrom Olmec bouncing balls to a sticky raincoat to soot... so who really invented the air tyre: the vet, or the Scot? 👇\n\n#history #histok #inventions #historytok #tyres #dunlop #goodyear #rubber\n\nNarrated with an AI voice.",
+   "asset_url": "https://github.com/yazrayes-prog/reel-poster/releases/download/queue/p_ee849fc9ef-tiktok_histok.mp4",
+   "asset_id": 958877819,
+   "status": "queued",
+   "queued_at": "2026-12-28T14:13:48Z",
+   "platform": "tiktok",
+   "tt_username": "histok31",
+   "mode": "inbox",
+   "tiktok": {
+    "privacy_level": null,
+    "allow_comment": false,
+    "allow_duet": false,
+    "allow_stitch": false,
+    "brand_organic": false,
+    "brand_content": false,
+    "is_aigc": true
+   }
   }
  ],
  "poster_ran": "2026-12-28T13:37:06Z"
