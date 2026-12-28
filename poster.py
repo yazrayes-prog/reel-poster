@@ -124,8 +124,29 @@ def download(url, dest):
             f.write(b)
 
 
+def wait_container(cid, token):
+    for _ in range(60):  # up to ~10 minutes of processing
+        s = meta_call("GET", "%s/%s?fields=status_code,status" % (GRAPH, cid), token)
+        if s.get("status_code") == "FINISHED":
+            return cid
+        if s.get("status_code") in ("ERROR", "EXPIRED"):
+            raise MetaError("Instagram couldn't process the video: %s" % (s.get("status") or s.get("status_code")))
+        time.sleep(10)
+    raise MetaError("Instagram still processing after 10 minutes; retrying next run")
+
+
 def prepare(item, ig_id, token):
-    """Upload the video to Instagram unpublished; return the container id once processed."""
+    """Have Instagram fetch the video from the release (signed link) unpublished; fall back to a direct upload."""
+    try:
+        with urllib.request.urlopen(urllib.request.Request(item["asset_url"], method="HEAD"), timeout=60) as r:
+            link = r.geturl()  # GitHub redirects to a signed storage link valid for about an hour
+        r = meta_call("POST", "%s/%s/media" % (GRAPH, ig_id), token, form={
+            "media_type": "REELS", "video_url": link, "caption": item["caption"].strip(), "share_to_feed": "true"})
+        if not r.get("id"):
+            raise MetaError("Instagram didn't create the upload")
+        return wait_container(r["id"], token)
+    except (MetaError, OSError, urllib.error.URLError) as e:
+        say("link upload failed (%s); trying a direct upload" % str(e)[:200])
     with tempfile.TemporaryDirectory() as d:
         f = os.path.join(d, "v.mp4")
         download(item["asset_url"], f)
@@ -138,15 +159,9 @@ def prepare(item, ig_id, token):
         with open(f, "rb") as fh:
             data = fh.read()
         meta_call("POST", r.get("uri") or "%s/ig-api-upload/%s/%s" % (RUPLOAD, GRAPH_VER, cid), token, body=data,
-                  headers={"offset": "0", "file_size": str(len(data))}, timeout=900)
-    for _ in range(60):  # up to ~10 minutes of processing
-        s = meta_call("GET", "%s/%s?fields=status_code,status" % (GRAPH, cid), token)
-        if s.get("status_code") == "FINISHED":
-            return cid
-        if s.get("status_code") in ("ERROR", "EXPIRED"):
-            raise MetaError("Instagram couldn't process the video: %s" % (s.get("status") or s.get("status_code")))
-        time.sleep(10)
-    raise MetaError("Instagram still processing after 10 minutes; retrying next run")
+                  headers={"offset": "0", "file_size": str(len(data)), "Content-Type": "application/octet-stream"},
+                  timeout=900)
+    return wait_container(cid, token)
 
 
 def publish(cid, ig_id, token):
