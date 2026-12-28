@@ -86,11 +86,17 @@ def meta_call(method, url, token=None, form=None, body=None, headers=None, timeo
     except urllib.error.HTTPError as e:
         raw = e.read()
         try:
-            err = json.loads(raw).get("error", {})
-            msg = err.get("error_user_msg") or err.get("message") or ""
+            j = json.loads(raw)
+            err = j.get("error") or j.get("debug_info") or {}
+            if not isinstance(err, dict):
+                err = {"message": str(err)}
+            msg = " ".join(str(x) for x in (err.get("error_user_title"), err.get("error_user_msg") or err.get("message"),
+                                            err.get("type"), err.get("code"), err.get("error_subcode")) if x)
+            msg = msg or raw.decode(errors="replace")[:200]
         except ValueError:
             msg = raw.decode(errors="replace")[:200]
-        raise MetaError("Meta HTTP %s: %s" % (e.code, msg[:300]))
+        where = urllib.parse.urlsplit(url)
+        raise MetaError("Meta HTTP %s at %s%s: %s" % (e.code, where.netloc.split(".")[0], where.path.rsplit("/", 1)[-1] and "/" + where.path.rsplit("/", 1)[-1], msg[:300]))
     except urllib.error.URLError as e:
         raise MetaError("Meta: network error (%s)" % e.reason)
     try:
