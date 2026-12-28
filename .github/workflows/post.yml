@@ -1,4 +1,4 @@
-# Publishes queued Instagram Reels at their time. Runs every 5 minutes (GitHub may start it a few minutes late).
+# Publishes queued Instagram Reels and TikTok videos at their time. Runs every 5 minutes (GitHub may start it a few minutes late).
 name: post
 on:
   schedule:
@@ -18,9 +18,13 @@ jobs:
       - name: Post what's due
         env:
           META_JSON: ${{ secrets.META_JSON }}
+          TIKTOK_KEY: ${{ secrets.TIKTOK_KEY }}
+          TIKTOK_APP: ${{ secrets.TIKTOK_APP }}
           GITHUB_TOKEN: ${{ github.token }}
         run: python3 poster.py run queue.json /tmp/updates.json
       - name: Save the queue
+        env:
+          TIKTOK_KEY: ${{ secrets.TIKTOK_KEY }}
         run: |
           git config user.name "poster"
           git config user.email "poster@users.noreply.github.com"
@@ -28,6 +32,7 @@ jobs:
             git fetch -q origin main && git reset -q --hard origin/main
             python3 poster.py apply queue.json /tmp/updates.json
             git add queue.json
+            [ -f tiktok.box ] && git add tiktok.box
             git diff --cached --quiet && exit 0
             git commit -qm "poster: update queue" && git push -q origin main && exit 0
             sleep 5
