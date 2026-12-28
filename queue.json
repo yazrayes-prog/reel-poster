@@ -9,10 +9,10 @@
    "status": "queued",
    "queued_at": "2026-12-28T11:49:07Z",
    "ig_username": "historeals1",
-   "tries": 1,
-   "error": "Meta HTTP 400: ",
-   "updated": "2026-12-28T12:14:06Z"
+   "tries": 2,
+   "error": "Meta HTTP 400 at rupload/18105451655404612: Request processing failed ProcessingFailedError",
+   "updated": "2026-12-28T12:21:06Z"
   }
  ],
- "poster_ran": "2026-12-28T12:14:07Z"
+ "poster_ran": "2026-12-28T12:21:06Z"
 }
