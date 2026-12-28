@@ -9,9 +9,9 @@
    "status": "posted",
    "queued_at": "2026-12-28T11:49:07Z",
    "ig_username": "historeals1",
-   "tries": 2,
-   "error": null,
-   "updated": "2026-12-28T12:24:09Z",
+   "tries": 3,
+   "error": "HTTP Error 404: Not Found",
+   "updated": "2026-12-28T12:24:25Z",
    "container": "18105451937404612",
    "prepared_at": "2026-12-28T12:23:59Z",
    "media_id": "18122624033611432",
@@ -19,5 +19,5 @@
    "posted_at": "2026-12-28T12:24:09Z"
   }
  ],
- "poster_ran": "2026-12-28T12:24:09Z"
+ "poster_ran": "2026-12-28T12:24:25Z"
 }
