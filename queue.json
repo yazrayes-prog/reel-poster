@@ -38,6 +38,27 @@
     "brand_content": false,
     "is_aigc": true
    }
+  },
+  {
+   "id": "p_853960d48d-tiktok_histok",
+   "when": "2026-12-28T13:20:00Z",
+   "caption": "Pencils had no eraser for 200 years. In 1770 you rubbed out mistakes with soft bread. 🍞✏️ #history #invention #histok",
+   "asset_url": "https://github.com/yazrayes-prog/reel-poster/releases/download/queue/p_853960d48d-tiktok_histok.mp4",
+   "asset_id": 958494572,
+   "status": "queued",
+   "queued_at": "2026-12-28T12:57:39Z",
+   "platform": "tiktok",
+   "tt_username": "histok31",
+   "mode": "direct",
+   "tiktok": {
+    "privacy_level": "SELF_ONLY",
+    "allow_comment": true,
+    "allow_duet": false,
+    "allow_stitch": false,
+    "brand_organic": true,
+    "brand_content": false,
+    "is_aigc": true
+   }
   }
  ],
  "poster_ran": "2026-12-28T12:24:25Z"
