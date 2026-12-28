@@ -249,6 +249,27 @@
     "brand_content": false,
     "is_aigc": true
    }
+  },
+  {
+   "id": "p_0889d3c771-tiktok_histok",
+   "when": "2026-12-29T18:00:00Z",
+   "caption": "Troy's guard noticed everything. The knock. The breathing. The sneeze. He let it in anyway. 🐴\n\nWould you have opened the gate? 👇\n\n#trojanhorse #greekmythology #history #historytok #histok #odyssey #ancientgreece #cybersecurity\n\nNarrated with an AI voice.",
+   "asset_url": "https://github.com/yazrayes-prog/reel-poster/releases/download/queue/p_0889d3c771-tiktok_histok.mp4",
+   "asset_id": 958732980,
+   "status": "queued",
+   "queued_at": "2026-12-28T13:45:06Z",
+   "platform": "tiktok",
+   "tt_username": "histok31",
+   "mode": "inbox",
+   "tiktok": {
+    "privacy_level": null,
+    "allow_comment": false,
+    "allow_duet": false,
+    "allow_stitch": false,
+    "brand_organic": false,
+    "brand_content": false,
+    "is_aigc": true
+   }
   }
  ],
  "poster_ran": "2026-12-28T13:37:06Z"
