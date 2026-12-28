@@ -24,7 +24,7 @@
    "caption": "Pencils had no eraser for 200 years. In 1770 you rubbed out mistakes with soft bread. Then a London shop sold a little cube of tree gum for three shillings, about two days' pay, and the English named it after what it did: rubber. Would you have paid it, or stuck with bread? 🍞✏️ #history #invention #pencil #london #histok\n\nMade with AI.\n",
    "asset_url": "https://github.com/yazrayes-prog/reel-poster/releases/download/queue/p_5ff9db19d9-tiktok_histok.mp4",
    "asset_id": 958350825,
-   "status": "queued",
+   "status": "processing",
    "queued_at": "2026-12-28T12:28:01Z",
    "platform": "tiktok",
    "tt_username": "histok31",
@@ -37,7 +37,11 @@
     "brand_organic": false,
     "brand_content": false,
     "is_aigc": true
-   }
+   },
+   "publish_id": "v_inbox_file~v2.7724338277834197014",
+   "sent_at": "2026-12-28T12:58:32Z",
+   "error": null,
+   "updated": "2026-12-28T12:58:32Z"
   },
   {
    "id": "p_853960d48d-tiktok_histok",
@@ -58,8 +62,11 @@
     "brand_organic": true,
     "brand_content": false,
     "is_aigc": true
-   }
+   },
+   "tries": 1,
+   "error": "TikTok HTTP 403: unaudited_client_can_only_post_to_private_accounts Please review our integration guidelines at https://developers.tiktok.com/doc/content-sharing-guidelines/",
+   "updated": "2026-12-28T13:20:06Z"
   }
  ],
- "poster_ran": "2026-12-28T12:24:25Z"
+ "poster_ran": "2026-12-28T13:20:07Z"
 }
