@@ -547,6 +547,27 @@
     "brand_content": false,
     "is_aigc": true
    }
+  },
+  {
+   "id": "p_948f949979-tiktok_histok",
+   "when": "2027-01-06T18:00:00Z",
+   "caption": "Brother… you overslept AGAIN. 🔔 The clock was built to get monks out of bed. Would you trust one to wake you up? 👇\n\n#history #medieval #clocks #monks #inventions #blender3d #animation #historytok\n\nNarrated with an AI voice.",
+   "asset_url": "https://github.com/yazrayes-prog/reel-poster/releases/download/queue/p_948f949979-tiktok_histok.mp4",
+   "asset_id": 958887767,
+   "status": "queued",
+   "queued_at": "2026-12-28T14:16:28Z",
+   "platform": "tiktok",
+   "tt_username": "histok31",
+   "mode": "inbox",
+   "tiktok": {
+    "privacy_level": null,
+    "allow_comment": false,
+    "allow_duet": false,
+    "allow_stitch": false,
+    "brand_organic": false,
+    "brand_content": false,
+    "is_aigc": true
+   }
   }
  ],
  "poster_ran": "2026-12-28T13:37:06Z"
