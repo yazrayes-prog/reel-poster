@@ -442,6 +442,27 @@
    "status": "queued",
    "queued_at": "2026-12-28T13:57:43Z",
    "ig_username": "thewandering.chronicler"
+  },
+  {
+   "id": "p_902ad3789a-tiktok_histok",
+   "when": "2026-12-31T17:00:00Z",
+   "caption": "For 3,000 years you couldn't bite chocolate. You drank it, bitter and cold. 🍫\n\nFrom a cacao bean to a bar in Bristol... so who really gave you the chocolate bar: Bristol, or Switzerland? 👇\n\n#history #histok #inventions #historytok #chocolate #bristol #switzerland #foodhistory\n\nNarrated with an AI voice.",
+   "asset_url": "https://github.com/yazrayes-prog/reel-poster/releases/download/queue/p_902ad3789a-tiktok_histok.mp4",
+   "asset_id": 958800523,
+   "status": "queued",
+   "queued_at": "2026-12-28T13:58:31Z",
+   "platform": "tiktok",
+   "tt_username": "histok31",
+   "mode": "inbox",
+   "tiktok": {
+    "privacy_level": null,
+    "allow_comment": false,
+    "allow_duet": false,
+    "allow_stitch": false,
+    "brand_organic": false,
+    "brand_content": false,
+    "is_aigc": true
+   }
   }
  ],
  "poster_ran": "2026-12-28T13:37:06Z"
