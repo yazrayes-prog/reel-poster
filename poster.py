@@ -291,6 +291,8 @@ def tt_call(method, url, token=None, body=None, headers=None, form=None, timeout
         j = json.loads(raw) if raw.strip() else {}
     except ValueError:
         j = {}
+    if not isinstance(j, dict):  # the upload PUT answers with an empty or "null" body
+        j = {}
     err = j.get("error") if isinstance(j.get("error"), dict) else None
     if code >= 400 or (err and err.get("code") not in (None, "ok")):
         msg = (err or {}).get("code") or j.get("error") or ""
@@ -426,7 +428,10 @@ def run(qfile, ufile):
         time.sleep(max(wait, 0) + 5)
         for item in nxt:
             merged = dict(item, **updates.get(item["id"], {}))
-            ch = tt_step(merged, box, now()) if item.get("platform") == "tiktok" else step(merged, accts, now())
+            try:
+                ch = tt_step(merged, box, now()) if item.get("platform") == "tiktok" else step(merged, accts, now())
+            except Exception as e:  # never lose the other posts' updates to one bad post
+                ch = dict(error="poster crashed: %s" % str(e)[:200], tries=merged.get("tries", 0) + 1)
             if ch:
                 updates[item["id"]] = dict(updates.get(item["id"], {}), **ch, updated=iso(now()))
     if tt_changed:
