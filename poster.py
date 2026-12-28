@@ -37,7 +37,8 @@ from datetime import datetime, timedelta, timezone
 GRAPH_VER = os.environ.get("META_GRAPH_VERSION", "v24.0")
 GRAPH = "https://graph.facebook.com/" + GRAPH_VER
 RUPLOAD = "https://rupload.facebook.com"
-PREP_MIN = 40        # upload this many minutes before the time
+PREP_MIN = 90        # upload this many minutes before the time (GitHub starts scheduled runs only about hourly)
+WAIT_MAX_MIN = 75    # a run that has a post ready within this many minutes stays up and publishes it on time
 LATE_H = 6           # later than this: give up rather than post hours late
 MAX_TRIES = 6        # failed attempts at one step before the post is marked failed
 CONTAINER_TTL_H = 23  # Instagram drops unpublished uploads after 24 h
@@ -391,6 +392,22 @@ def run(qfile, ufile):
             ch = step(item, accts, now())
         if ch:
             updates[item["id"]] = dict(ch, updated=iso(now()))
+    # GitHub runs the 5-minute schedule only about once an hour, so a run that finds posts due before the next
+    # likely run waits for them and publishes on time (jobs may run for hours; this repo is public, so minutes are free).
+    while True:
+        t = now()
+        nxt = [i for i in items if (updates.get(i["id"], {}).get("status") or i.get("status")) in ("ready", "queued")
+               and timedelta(0) < parse(i["when"]) - t <= timedelta(minutes=WAIT_MAX_MIN)]
+        if not nxt:
+            break
+        wait = min((parse(i["when"]) - t).total_seconds() for i in nxt)
+        say("waiting %d s for the next post" % wait)
+        time.sleep(max(wait, 0) + 5)
+        for item in nxt:
+            merged = dict(item, **updates.get(item["id"], {}))
+            ch = tt_step(merged, box, now()) if item.get("platform") == "tiktok" else step(merged, accts, now())
+            if ch:
+                updates[item["id"]] = dict(updates.get(item["id"], {}), **ch, updated=iso(now()))
     if tt_changed:
         updates["_tiktok"] = {n: box["accounts"][n] for n in tt_changed}
     json.dump(updates, open(ufile, "w"), indent=1)
