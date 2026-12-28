@@ -484,6 +484,27 @@
     "brand_content": false,
     "is_aigc": true
    }
+  },
+  {
+   "id": "p_f20300b5a4-tiktok_histok",
+   "when": "2027-01-02T18:00:00Z",
+   "caption": "A giant wooden horse at your gate. It's breathing. It sneezed. 🐴\n\nWould you have let it in? 👇\n\n#trojanhorse #greekmythology #history #historytok #histok #mythology #ancientgreece\n\nNarrated with an AI voice.",
+   "asset_url": "https://github.com/yazrayes-prog/reel-poster/releases/download/queue/p_f20300b5a4-tiktok_histok.mp4",
+   "asset_id": 958809041,
+   "status": "queued",
+   "queued_at": "2026-12-28T14:00:21Z",
+   "platform": "tiktok",
+   "tt_username": "histok31",
+   "mode": "inbox",
+   "tiktok": {
+    "privacy_level": null,
+    "allow_comment": false,
+    "allow_duet": false,
+    "allow_stitch": false,
+    "brand_organic": false,
+    "brand_content": false,
+    "is_aigc": true
+   }
   }
  ],
  "poster_ran": "2026-12-28T13:37:06Z"
