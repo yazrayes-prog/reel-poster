@@ -74,9 +74,13 @@
    "caption": "He was asked to pick the most beautiful goddess. Troy paid for it. 🍎🔥\n\nA burning-torch dream, a bear, a golden apple and three bribes... so which gift would you have picked: power, victory or love? 👇\n\n#greekmythology #history #historytok #histok #trojanwar #mythology #ancientgreece\n\nNarrated with an AI voice.",
    "asset_url": "https://github.com/yazrayes-prog/reel-poster/releases/download/queue/p_18ea3c4065-instagram_histok.mp4",
    "asset_id": 958688055,
-   "status": "queued",
+   "status": "ready",
    "queued_at": "2026-12-28T13:36:07Z",
-   "ig_username": "historeals1"
+   "ig_username": "historeals1",
+   "container": "18105474719404612",
+   "prepared_at": "2026-12-28T16:11:32Z",
+   "error": null,
+   "updated": "2026-12-28T16:11:32Z"
   },
   {
    "id": "p_3e85e80e05-instagram_histok",
@@ -717,5 +721,5 @@
    }
   }
  ],
- "poster_ran": "2026-12-28T13:37:06Z"
+ "poster_ran": "2026-12-28T16:11:33Z"
 }
