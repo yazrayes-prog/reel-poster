@@ -652,6 +652,27 @@
     "brand_content": false,
     "is_aigc": true
    }
+  },
+  {
+   "id": "p_642081ae8d-tiktok_histok",
+   "when": "2027-01-12T18:00:00Z",
+   "caption": "That blade on every soldier's rifle? It's a spear. 🗡️\n\nFrom a sharpened stick to a bayonet... so is a bayonet the last spear, or just a knife on a gun? 👇\n\n#history #histok #weapons #inventions #historytok #medieval\n\nNarrated with an AI voice.",
+   "asset_url": "https://github.com/yazrayes-prog/reel-poster/releases/download/queue/p_642081ae8d-tiktok_histok.mp4",
+   "asset_id": 958930671,
+   "status": "queued",
+   "queued_at": "2026-12-28T14:24:22Z",
+   "platform": "tiktok",
+   "tt_username": "histok31",
+   "mode": "inbox",
+   "tiktok": {
+    "privacy_level": null,
+    "allow_comment": false,
+    "allow_duet": false,
+    "allow_stitch": false,
+    "brand_organic": false,
+    "brand_content": false,
+    "is_aigc": true
+   }
   }
  ],
  "poster_ran": "2026-12-28T13:37:06Z"
