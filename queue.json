@@ -148,11 +148,12 @@
    "ig_username": "historeals1",
    "container": "18105589685404612",
    "prepared_at": "2026-12-29T18:46:27Z",
-   "error": null,
-   "updated": "2026-12-29T20:00:15Z",
+   "error": "HTTP Error 404: Not Found",
+   "updated": "2026-12-29T20:00:39Z",
    "media_id": "18246934915318457",
    "url": "https://www.instagram.com/reel/DhiwKD4hx7m/",
-   "posted_at": "2026-12-29T20:00:15Z"
+   "posted_at": "2026-12-29T20:00:15Z",
+   "tries": 1
   },
   {
    "id": "p_372466d10b-instagram_histok",
@@ -235,11 +236,12 @@
    "ig_username": "thewandering.chronicler",
    "container": "17930621655265875",
    "prepared_at": "2026-12-29T18:47:10Z",
-   "error": null,
-   "updated": "2026-12-29T20:00:24Z",
+   "error": "HTTP Error 404: Not Found",
+   "updated": "2026-12-29T20:00:39Z",
    "media_id": "18150792562607502",
    "url": "https://www.instagram.com/reel/DhiwQNfMM8v/",
-   "posted_at": "2026-12-29T20:00:24Z"
+   "posted_at": "2026-12-29T20:00:24Z",
+   "tries": 1
   },
   {
    "id": "p_f4586998ea-instagram",
@@ -326,9 +328,9 @@
    "publish_id": "v_inbox_file~v2.7724787360994478102",
    "sent_at": "2026-12-29T18:00:21Z",
    "error": null,
-   "updated": "2026-12-29T18:45:34Z",
+   "updated": "2026-12-29T20:00:39Z",
    "tries": 1,
-   "posted_at": "2026-12-29T18:45:34Z"
+   "posted_at": "2026-12-29T20:00:39Z"
   },
   {
    "id": "p_372466d10b-tiktok_histok",
@@ -776,5 +778,5 @@
    }
   }
  ],
- "poster_ran": "2026-12-29T20:00:25Z"
+ "poster_ran": "2026-12-29T20:00:40Z"
 }
