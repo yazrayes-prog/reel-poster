@@ -261,7 +261,7 @@
    "caption": "A day in the life of a mason on the Bell Rock, 1809. You sleep in a hut on stilts eleven miles out in the North Sea, and the rock you're building on only comes up for about two hours a tide. A pound a week plus beer. Would you take the job? 🌊 #history #dayinthelife #lighthouse #scotland #engineering #histok\n\nNarrated with an AI voice.",
    "asset_url": "https://github.com/yazrayes-prog/reel-poster/releases/download/queue/p_8333aacbb1-tiktok_histok.mp4",
    "asset_id": 958726341,
-   "status": "processing",
+   "status": "inbox",
    "queued_at": "2026-12-28T13:43:50Z",
    "platform": "tiktok",
    "tt_username": "histok31",
@@ -278,7 +278,8 @@
    "publish_id": "v_inbox_file~v2.7724624963420014614",
    "sent_at": "2026-12-29T07:30:18Z",
    "error": null,
-   "updated": "2026-12-29T07:30:18Z"
+   "updated": "2026-12-29T07:59:02Z",
+   "posted_at": "2026-12-29T07:59:02Z"
   },
   {
    "id": "p_0889d3c771-tiktok_histok",
@@ -747,5 +748,5 @@
    }
   }
  ],
- "poster_ran": "2026-12-29T07:30:18Z"
+ "poster_ran": "2026-12-29T07:59:02Z"
 }
