@@ -143,9 +143,16 @@
    "caption": "Tesla vs Edison. The War of the Currents, if they'd settled it with their fists. ⚡🔥 Who really won? #tesla #edison #history #anime #animation #histok #warofthecurrents\n\nNarrated with an AI voice.",
    "asset_url": "https://github.com/yazrayes-prog/reel-poster/releases/download/queue/p_0a9889d71f-instagram_histok.mp4",
    "asset_id": 958698962,
-   "status": "queued",
+   "status": "posted",
    "queued_at": "2026-12-28T13:38:10Z",
-   "ig_username": "historeals1"
+   "ig_username": "historeals1",
+   "container": "18105589685404612",
+   "prepared_at": "2026-12-29T18:46:27Z",
+   "error": null,
+   "updated": "2026-12-29T20:00:15Z",
+   "media_id": "18246934915318457",
+   "url": "https://www.instagram.com/reel/DhiwKD4hx7m/",
+   "posted_at": "2026-12-29T20:00:15Z"
   },
   {
    "id": "p_372466d10b-instagram_histok",
@@ -223,9 +230,16 @@
    "caption": "He met every disaster like a spot of drizzle.\n\nOne eye, one hand, two plane crashes, and nothing ever rattled him.\n\n🎧 Full story (over an hour and a half) on YouTube, The Wandering Chronicler: https://youtu.be/mw1l0ib9k-E (sources in the description)\n\nIn bed already? Rest your eyes. He'd have told you there's nothing to worry about. 🌙\n\n#history #historyfacts #sleepstory #bedtimestory\n\nNarrated with an AI voice.",
    "asset_url": "https://github.com/yazrayes-prog/reel-poster/releases/download/queue/p_5d1337db8f-instagram.mp4",
    "asset_id": 958716215,
-   "status": "queued",
+   "status": "posted",
    "queued_at": "2026-12-28T13:41:13Z",
-   "ig_username": "thewandering.chronicler"
+   "ig_username": "thewandering.chronicler",
+   "container": "17930621655265875",
+   "prepared_at": "2026-12-29T18:47:10Z",
+   "error": null,
+   "updated": "2026-12-29T20:00:24Z",
+   "media_id": "18150792562607502",
+   "url": "https://www.instagram.com/reel/DhiwQNfMM8v/",
+   "posted_at": "2026-12-29T20:00:24Z"
   },
   {
    "id": "p_f4586998ea-instagram",
@@ -295,7 +309,7 @@
    "caption": "Troy's guard noticed everything. The knock. The breathing. The sneeze. He let it in anyway. 🐴\n\nWould you have opened the gate? 👇\n\n#trojanhorse #greekmythology #history #historytok #histok #odyssey #ancientgreece #cybersecurity\n\nNarrated with an AI voice.",
    "asset_url": "https://github.com/yazrayes-prog/reel-poster/releases/download/queue/p_0889d3c771-tiktok_histok.mp4",
    "asset_id": 958732980,
-   "status": "processing",
+   "status": "inbox",
    "queued_at": "2026-12-28T13:45:06Z",
    "platform": "tiktok",
    "tt_username": "histok31",
@@ -311,9 +325,10 @@
    },
    "publish_id": "v_inbox_file~v2.7724787360994478102",
    "sent_at": "2026-12-29T18:00:21Z",
-   "error": "HTTP Error 404: Not Found",
-   "updated": "2026-12-29T18:00:39Z",
-   "tries": 1
+   "error": null,
+   "updated": "2026-12-29T18:45:34Z",
+   "tries": 1,
+   "posted_at": "2026-12-29T18:45:34Z"
   },
   {
    "id": "p_372466d10b-tiktok_histok",
@@ -761,5 +776,5 @@
    }
   }
  ],
- "poster_ran": "2026-12-29T18:00:40Z"
+ "poster_ran": "2026-12-29T20:00:25Z"
 }
