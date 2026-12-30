@@ -178,9 +178,13 @@
    "caption": "40,000 years ago they painted the animals they feared. One of them is asleep in your home tonight. 🔥🐺\n\nWhich one would have got you first? 👇\n\n#history #iceage #caveart #prehistoric #mammoth #animals #storytime #histok\n\nNarrated with an AI voice.",
    "asset_url": "https://github.com/yazrayes-prog/reel-poster/releases/download/queue/p_2a77334fb6-instagram_histok.mp4",
    "asset_id": 958704128,
-   "status": "queued",
+   "status": "ready",
    "queued_at": "2026-12-28T13:39:06Z",
-   "ig_username": "historeals1"
+   "ig_username": "historeals1",
+   "container": "18105687581404612",
+   "prepared_at": "2026-12-30T16:38:52Z",
+   "error": null,
+   "updated": "2026-12-30T16:38:52Z"
   },
   {
    "id": "p_902ad3789a-instagram_histok",
@@ -790,5 +794,5 @@
    }
   }
  ],
- "poster_ran": "2026-12-30T14:18:01Z"
+ "poster_ran": "2026-12-30T16:38:53Z"
 }
