@@ -161,9 +161,16 @@
    "caption": "Cumberland, 1752. A guard found a pencil in my pocket and the mood changed fast. ✏️⛓️ #history #timetravel #pencil #histok #inventions\n\nNarrated with an AI voice.",
    "asset_url": "https://github.com/yazrayes-prog/reel-poster/releases/download/queue/p_372466d10b-instagram_histok.mp4",
    "asset_id": 958701447,
-   "status": "queued",
+   "status": "posted",
    "queued_at": "2026-12-28T13:38:40Z",
-   "ig_username": "historeals1"
+   "ig_username": "historeals1",
+   "container": "18105633272404612",
+   "prepared_at": "2026-12-30T06:22:27Z",
+   "error": null,
+   "updated": "2026-12-30T07:30:15Z",
+   "media_id": "17921107824509224",
+   "url": "https://www.instagram.com/reel/Dhj_0aNyiJk/",
+   "posted_at": "2026-12-30T07:30:15Z"
   },
   {
    "id": "p_2a77334fb6-instagram_histok",
@@ -338,7 +345,7 @@
    "caption": "Cumberland, 1752. A guard found a pencil in my pocket and the mood changed fast. ✏️⛓️ #history #timetravel #pencil #histok #inventions\n\nNarrated with an AI voice.",
    "asset_url": "https://github.com/yazrayes-prog/reel-poster/releases/download/queue/p_372466d10b-tiktok_histok.mp4",
    "asset_id": 958737974,
-   "status": "queued",
+   "status": "processing",
    "queued_at": "2026-12-28T13:45:53Z",
    "platform": "tiktok",
    "tt_username": "histok31",
@@ -351,7 +358,11 @@
     "brand_organic": false,
     "brand_content": false,
     "is_aigc": true
-   }
+   },
+   "publish_id": "v_inbox_file~v2.7724996047361280022",
+   "sent_at": "2026-12-30T07:30:20Z",
+   "error": null,
+   "updated": "2026-12-30T07:30:20Z"
   },
   {
    "id": "p_2a77334fb6-tiktok_histok",
@@ -778,5 +789,5 @@
    }
   }
  ],
- "poster_ran": "2026-12-30T02:43:04Z"
+ "poster_ran": "2026-12-30T07:30:21Z"
 }
