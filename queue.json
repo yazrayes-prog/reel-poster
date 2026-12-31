@@ -200,11 +200,12 @@
    "ig_username": "historeals1",
    "container": "18105803096404612",
    "prepared_at": "2026-12-31T16:09:07Z",
-   "error": null,
-   "updated": "2026-12-31T17:00:14Z",
+   "error": "HTTP Error 404: Not Found",
+   "updated": "2026-12-31T17:00:33Z",
    "media_id": "18151638391588248",
    "url": "https://www.instagram.com/reel/DhnnvdHO4EI/",
-   "posted_at": "2026-12-31T17:00:14Z"
+   "posted_at": "2026-12-31T17:00:14Z",
+   "tries": 1
   },
   {
    "id": "p_fa3285a459-instagram_histok",
@@ -557,8 +558,9 @@
    },
    "publish_id": "v_inbox_file~v2.7725514067464521730",
    "sent_at": "2026-12-31T17:00:18Z",
-   "error": null,
-   "updated": "2026-12-31T17:00:18Z"
+   "error": "HTTP Error 404: Not Found",
+   "updated": "2026-12-31T17:00:34Z",
+   "tries": 1
   },
   {
    "id": "p_fa3285a459-tiktok_histok",
@@ -813,5 +815,5 @@
    }
   }
  ],
- "poster_ran": "2026-12-31T17:00:19Z"
+ "poster_ran": "2026-12-31T17:00:34Z"
 }
