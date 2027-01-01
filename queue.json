@@ -827,6 +827,16 @@
     "brand_content": false,
     "is_aigc": true
    }
+  },
+  {
+   "id": "p_e610311ff9-instagram",
+   "when": "2027-01-09T20:00:00Z",
+   "caption": "One kitchen fire, two jobs: in 1650s Seoul it cooked the rice and warmed the floor of the next room.\n\nHere's how it worked, told slowly.\n\n🎧 Full story (three hours) on YouTube, The Wandering Chronicler: https://youtu.be/E5k7dj-5qtc (sources in the description)\n\nWarm floor, quiet house. Rest your eyes and let the fire do the rest. 🌙\n\n#history #historyfacts #sleepstory #korea\n\nNarrated with an AI voice.",
+   "asset_url": "https://github.com/yazrayes-prog/reel-poster/releases/download/queue/p_e610311ff9-instagram.mp4",
+   "asset_id": 985974135,
+   "status": "queued",
+   "queued_at": "2027-01-01T21:25:21Z",
+   "ig_username": "thewandering.chronicler"
   }
  ],
  "poster_ran": "2027-01-01T18:06:29Z"
