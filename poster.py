@@ -39,6 +39,7 @@ GRAPH = "https://graph.facebook.com/" + GRAPH_VER
 RUPLOAD = "https://rupload.facebook.com"
 PREP_MIN = 90        # upload this many minutes before the time (GitHub starts scheduled runs only about hourly)
 WAIT_MAX_MIN = 75    # a run that has a post ready within this many minutes stays up and publishes it on time
+RUN_MAX_MIN = 95     # a run never waits past this: the workflow stops the job at 120 minutes and its results would be lost
 LATE_H = 6           # later than this: give up rather than post hours late
 MAX_TRIES = 6        # failed attempts at one step before the post is marked failed
 CONTAINER_TTL_H = 23  # Instagram drops unpublished uploads after 24 h
@@ -176,6 +177,29 @@ def publish(cid, ig_id, token):
     return mid, link
 
 
+def still_wanted(item):
+    """Look at the live queue right before posting: a run can wait over an hour, and the owner may have cancelled or
+    replaced the post meanwhile. If GitHub can't be reached, leave the post for the next run."""
+    repo, tok = os.environ.get("GITHUB_REPOSITORY"), os.environ.get("GITHUB_TOKEN")
+    if not (repo and tok):
+        return True  # not running on GitHub
+    url = "https://api.github.com/repos/%s/contents/queue.json?ref=main" % repo
+    for n in range(3):
+        try:
+            with urllib.request.urlopen(urllib.request.Request(url, headers={
+                    "Authorization": "Bearer " + tok, "Accept": "application/vnd.github.raw"}), timeout=60) as r:
+                q = json.loads(r.read())
+            live = next((i for i in q.get("posts", []) if i["id"] == item["id"]), {})
+            ok = live.get("status") in ("queued", "ready") and live.get("queued_at") == item.get("queued_at")
+            if not ok:
+                say("skip %s: cancelled or replaced on the Mac" % item["id"])
+            return ok
+        except (OSError, ValueError) as e:
+            say("could not re-read the queue (%s)" % str(e)[:120])
+            time.sleep(5 * (n + 1))
+    return False
+
+
 def delete_asset(item):
     """Remove the posted video from the public release (best effort)."""
     repo, tok = os.environ.get("GITHUB_REPOSITORY"), os.environ.get("GITHUB_TOKEN")
@@ -214,6 +238,8 @@ def step(item, accts, t):
             ch = dict(status="ready", container=prepare(item, ig_id, token), prepared_at=iso(now()), error=None)
             if when > now():
                 return ch
+        if not still_wanted(item):
+            return ch or None
         say("publish %s" % item["id"])
         mid, link = publish(ch.get("container") or item["container"], ig_id, token)
         delete_asset(item)
@@ -376,6 +402,8 @@ def tt_step(item, box, t):
                 return None
             if t - when > timedelta(hours=LATE_H):
                 return dict(status="failed", error="missed its time by more than %d h; nothing went out" % LATE_H)
+            if not still_wanted(item):
+                return None
             say("tiktok send %s (%s)" % (item["id"], item.get("mode") or "inbox"))
             pid = tt_send(item, token)
             delete_asset(item)
@@ -407,20 +435,33 @@ def run(qfile, ufile):
     box = tt_box()
     tt_changed = tt_refresh(box, t)
     items = sorted(q.get("posts", []), key=lambda i: i["when"])
-    updates = {}
+    updates, began = {}, now()
+
+    def keep(item, ch):
+        """Note the change and save it at once, so a crash can't lose the record of a post that went out."""
+        if ch:
+            updates[item["id"]] = dict(updates.get(item["id"], {}), **ch, updated=iso(now()), queued_at=item.get("queued_at"))
+        out = dict(updates)
+        if tt_changed:
+            out["_tiktok"] = {n: box["accounts"][n] for n in tt_changed}
+        with open(ufile + ".tmp", "w") as f:
+            json.dump(out, f, indent=1)
+        os.replace(ufile + ".tmp", ufile)
+
+    keep(None, None)
     for item in items:
         if item.get("platform") == "tiktok":
             ch = tt_step(item, box, now())
         else:
             ch = step(item, accts, now())
-        if ch:
-            updates[item["id"]] = dict(ch, updated=iso(now()))
+        keep(item, ch)
     # GitHub runs the 5-minute schedule only about once an hour, so a run that finds posts due before the next
     # likely run waits for them and publishes on time (jobs may run for hours; this repo is public, so minutes are free).
     while True:
         t = now()
         nxt = [i for i in items if (updates.get(i["id"], {}).get("status") or i.get("status")) in ("ready", "queued")
-               and timedelta(0) < parse(i["when"]) - t <= timedelta(minutes=WAIT_MAX_MIN)]
+               and timedelta(0) < parse(i["when"]) - t <= timedelta(minutes=WAIT_MAX_MIN)
+               and parse(i["when"]) - began <= timedelta(minutes=RUN_MAX_MIN)]
         if not nxt:
             break
         wait = min((parse(i["when"]) - t).total_seconds() for i in nxt)
@@ -432,11 +473,7 @@ def run(qfile, ufile):
                 ch = tt_step(merged, box, now()) if item.get("platform") == "tiktok" else step(merged, accts, now())
             except Exception as e:  # never lose the other posts' updates to one bad post
                 ch = dict(error="poster crashed: %s" % str(e)[:200], tries=merged.get("tries", 0) + 1)
-            if ch:
-                updates[item["id"]] = dict(updates.get(item["id"], {}), **ch, updated=iso(now()))
-    if tt_changed:
-        updates["_tiktok"] = {n: box["accounts"][n] for n in tt_changed}
-    json.dump(updates, open(ufile, "w"), indent=1)
+            keep(item, ch)
     say("%d post(s) in queue, %d changed, %d TikTok token(s) refreshed" % (len(items), len(updates), len(tt_changed)))
 
 
@@ -452,7 +489,8 @@ def apply(qfile, ufile):
                 box["accounts"][name] = a
         open(TT_BOX, "w").write(box_seal(os.environ["TIKTOK_KEY"], box))
     for item in q.get("posts", []):
-        if item["id"] in u and item.get("status") != "cancelled":
+        if item["id"] in u and item.get("status") != "cancelled" and \
+                u[item["id"]].get("queued_at") == item.get("queued_at"):  # not a newer version queued meanwhile
             item.update(u[item["id"]])
     last = q.get("poster_ran")
     if u or not last or now() - parse(last) > timedelta(hours=6):  # heartbeat without a commit every 5 minutes

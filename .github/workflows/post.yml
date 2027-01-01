@@ -23,6 +23,7 @@ jobs:
           GITHUB_TOKEN: ${{ github.token }}
         run: python3 poster.py run queue.json /tmp/updates.json
       - name: Save the queue
+        if: always()
         env:
           TIKTOK_KEY: ${{ secrets.TIKTOK_KEY }}
         run: |
