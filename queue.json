@@ -577,7 +577,7 @@
    "caption": "His stepmum sent snakes into his cradle. He was a baby. He won. 🐍\n\nForty years, twelve tasks, one poisoned shirt... and then she gave him her daughter. Which task would you have refused? 👇\n\n#hercules #greekmythology #mythology #history #historytok #histok #hera #ancientgreece\n\nNarrated with an AI voice.",
    "asset_url": "https://github.com/yazrayes-prog/reel-poster/releases/download/queue/p_fa3285a459-tiktok_histok.mp4",
    "asset_id": 958804271,
-   "status": "processing",
+   "status": "inbox",
    "queued_at": "2026-12-28T13:59:51Z",
    "platform": "tiktok",
    "tt_username": "histok31",
@@ -594,7 +594,8 @@
    "publish_id": "v_inbox_file~v2.7725900683613964310",
    "sent_at": "2027-01-01T18:00:36Z",
    "error": null,
-   "updated": "2027-01-01T18:00:36Z"
+   "updated": "2027-01-01T18:06:29Z",
+   "posted_at": "2027-01-01T18:06:29Z"
   },
   {
    "id": "p_f20300b5a4-tiktok_histok",
@@ -828,5 +829,5 @@
    }
   }
  ],
- "poster_ran": "2027-01-01T18:00:37Z"
+ "poster_ran": "2027-01-01T18:06:29Z"
 }
