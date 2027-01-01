@@ -213,9 +213,16 @@
    "caption": "His stepmum sent snakes into his cradle. He was a baby. He won. 🐍\n\nForty years, twelve tasks, one poisoned shirt... and then she gave him her daughter. Which task would you have refused? 👇\n\n#hercules #greekmythology #mythology #history #historytok #histok #hera #ancientgreece\n\nNarrated with an AI voice.",
    "asset_url": "https://github.com/yazrayes-prog/reel-poster/releases/download/queue/p_fa3285a459-instagram_histok.mp4",
    "asset_id": 958708053,
-   "status": "queued",
+   "status": "posted",
    "queued_at": "2026-12-28T13:39:47Z",
-   "ig_username": "historeals1"
+   "ig_username": "historeals1",
+   "container": "18105977468404612",
+   "prepared_at": "2027-01-01T16:57:14Z",
+   "error": null,
+   "updated": "2027-01-01T18:00:14Z",
+   "media_id": "17925700593467098",
+   "url": "https://www.instagram.com/reel/DhqSECyNtQp/",
+   "posted_at": "2027-01-01T18:00:14Z"
   },
   {
    "id": "p_f20300b5a4-instagram_histok",
@@ -569,7 +576,7 @@
    "caption": "His stepmum sent snakes into his cradle. He was a baby. He won. 🐍\n\nForty years, twelve tasks, one poisoned shirt... and then she gave him her daughter. Which task would you have refused? 👇\n\n#hercules #greekmythology #mythology #history #historytok #histok #hera #ancientgreece\n\nNarrated with an AI voice.",
    "asset_url": "https://github.com/yazrayes-prog/reel-poster/releases/download/queue/p_fa3285a459-tiktok_histok.mp4",
    "asset_id": 958804271,
-   "status": "queued",
+   "status": "processing",
    "queued_at": "2026-12-28T13:59:51Z",
    "platform": "tiktok",
    "tt_username": "histok31",
@@ -582,7 +589,11 @@
     "brand_organic": false,
     "brand_content": false,
     "is_aigc": true
-   }
+   },
+   "publish_id": "v_inbox_file~v2.7725900612008888342",
+   "sent_at": "2027-01-01T18:00:19Z",
+   "error": null,
+   "updated": "2027-01-01T18:00:19Z"
   },
   {
    "id": "p_f20300b5a4-tiktok_histok",
@@ -816,5 +827,5 @@
    }
   }
  ],
- "poster_ran": "2027-01-01T12:40:05Z"
+ "poster_ran": "2027-01-01T18:00:19Z"
 }
