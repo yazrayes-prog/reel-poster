@@ -837,6 +837,27 @@
    "status": "queued",
    "queued_at": "2027-01-01T21:25:21Z",
    "ig_username": "thewandering.chronicler"
+  },
+  {
+   "id": "p_afec8506bc-tiktok_histok",
+   "when": "2027-01-03T18:00:00Z",
+   "caption": "Could you still demand trial by combat? Someone tried in 2020. ⚖️\n\nUntil 1819, England let you answer a court case with a fight. Then rules took over: referees, gloves, a count to ten... so is the UFC just trial by combat with a referee? 🥊👇\n\n#history #histok #thomas #law #ufc #mma #boxing #historyfacts #medieval\n\nNarrated with an AI voice.",
+   "asset_url": "https://github.com/yazrayes-prog/reel-poster/releases/download/queue/p_afec8506bc-tiktok_histok.mp4",
+   "asset_id": 985978842,
+   "status": "queued",
+   "queued_at": "2027-01-01T21:26:31Z",
+   "platform": "tiktok",
+   "tt_username": "histok31",
+   "mode": "inbox",
+   "tiktok": {
+    "privacy_level": null,
+    "allow_comment": false,
+    "allow_duet": false,
+    "allow_stitch": false,
+    "brand_organic": false,
+    "brand_content": false,
+    "is_aigc": true
+   }
   }
  ],
  "poster_ran": "2027-01-01T18:06:29Z"
