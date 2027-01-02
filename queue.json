@@ -905,9 +905,16 @@
    "caption": "Paris, 1905. A cabbie bets his horse beats my letter to my date. Mine's going underground, through a pipe under the street. Who won? 🐎📮 #history #paris #timetravel #inventions #histok\n\nNarrated with an AI voice.",
    "asset_url": "https://github.com/yazrayes-prog/reel-poster/releases/download/queue/p_57569785a2-instagram_histok.mp4",
    "asset_id": 986111487,
-   "status": "queued",
+   "status": "posted",
    "queued_at": "2027-01-01T21:58:45Z",
-   "ig_username": "historeals1"
+   "ig_username": "historeals1",
+   "container": "18106038239404612",
+   "prepared_at": "2027-01-02T08:25:31Z",
+   "error": null,
+   "updated": "2027-01-02T09:30:14Z",
+   "media_id": "18152563156607333",
+   "url": "https://www.instagram.com/reel/Dhr8RpqhWNx/",
+   "posted_at": "2027-01-02T09:30:14Z"
   },
   {
    "id": "p_951d9c22e3-instagram_histok",
@@ -1000,5 +1007,5 @@
    "ig_username": "overfixed01"
   }
  ],
- "poster_ran": "2027-01-02T06:48:55Z"
+ "poster_ran": "2027-01-02T09:30:15Z"
 }
