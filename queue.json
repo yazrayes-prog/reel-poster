@@ -910,11 +910,12 @@
    "ig_username": "historeals1",
    "container": "18106038239404612",
    "prepared_at": "2027-01-02T08:25:31Z",
-   "error": null,
-   "updated": "2027-01-02T09:30:14Z",
+   "error": "HTTP Error 404: Not Found",
+   "updated": "2027-01-02T09:30:27Z",
    "media_id": "18152563156607333",
    "url": "https://www.instagram.com/reel/Dhr8RpqhWNx/",
-   "posted_at": "2027-01-02T09:30:14Z"
+   "posted_at": "2027-01-02T09:30:14Z",
+   "tries": 1
   },
   {
    "id": "p_951d9c22e3-instagram_histok",
@@ -1007,5 +1008,5 @@
    "ig_username": "overfixed01"
   }
  ],
- "poster_ran": "2027-01-02T09:30:15Z"
+ "poster_ran": "2027-01-02T09:30:27Z"
 }
